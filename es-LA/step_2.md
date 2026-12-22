@@ -10,23 +10,41 @@ Agrega imágenes de muestra de manzanas y tomates.
 
 ### Prepara el modelo
 
+--- task ---
+
 Abre [Teachable Machine](https://rpf.io/tm){:target="_blank"}. Selecciona “español latinoamericano” en el menú de idiomas que aparece en la parte inferior de la página.
+
+--- /task ---
+
+--- task ---
 
 Renombra 'Class 1' a 'Manzana'.
 
 Renombre 'Class 2' a 'Tomate'.
 
+--- /task ---
+
 ### Descarga las imágenes de muestra
+
+--- task ---
 
 Descarga la [carpeta que contiene las imágenes de muestra](https://rpf.io/tams){:target="_blank"}.
 
+--- /task ---
 La carpeta se descargará como un archivo comprimido zip.
+--- task ---
+
 
 Descomprime la carpeta.
 
+--- /task ---
+
+--- collapse ---
+
 ---
 
-## title: Cómo descomprimir
+title: Cómo descomprimir
+---
 
 **Microsoft Windows**
 
@@ -51,9 +69,17 @@ Descomprime la carpeta.
 - Abre la carpeta 'Descargas'.
 - Haz clic derecho sobre el archivo zip y selecciona **Extraer Aquí**.
 
+--- /collapse ---
+
 ### Agrega las imágenes de muestra
+
+--- task ---
 
 Sube las imágenes de **manzanas** verdes a la clase 'Manzana'.
 
+--- /task ---
+
+--- task ---
 Sube imágenes de **tomates** rojos a la clase 'Tomate'.
+--- /task ---
 

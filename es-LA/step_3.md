@@ -10,19 +10,30 @@ Entrena el modelo para que detecte lo que estés sosteniendo.
 
 ### Entrena el modelo
 
+--- task ---
 Haz clic en **Entrenar Modelo**.
 
 **Nota:** ¡Ten paciencia! Puede tardar de 10 a 20 segundos en completarse.
 
 ![El botón 'Entrenar modelo'.](images/train_model.png)
 
+--- /task ---
+
 ### Prueba el modelo
+
+--- task ---
 
 Sostén tu manzana **verde** frente a la cámara web.
 
 El modelo debería realizar una predicción con una **puntuación de alta fiabilidad** de que es una **manzana**.
 
+--- /task ---
+
+--- task ---
+
 Sostén tu tomate **rojo** frente a la cámara web.
 
 El modelo debería realizar una predicción con una **puntuación de alta fiabilidad** de que es un **tomate**.
+
+--- /task ---
 
