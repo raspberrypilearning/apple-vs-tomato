@@ -43,6 +43,7 @@ Haz clic en **Entrenar Modelo**.
 ![El botón 'Entrenar modelo'.](images/train_model.png)
 
 --- /task ---
+
 Cuando el modelo esté entrenado, se abrirá el panel de Vista previa.
 
 --- task ---
@@ -65,8 +66,9 @@ Esto se debe a que has agregado datos de entrenamiento a la clase 'Manzana' con 
 
 --- collapse ---
 ---
-
 title: Nota para los educadores
 ---
+
 Puedes optar por introducir a los estudiantes el concepto del sesgo ético que puede resultar del uso de datos de entrenamiento sesgados.
 
+--- /collapse ---
