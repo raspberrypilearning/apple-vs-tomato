@@ -7,6 +7,7 @@ Entrena un modelo de aprendizaje automático a detectar si estás sosteniendo un
 Necesitarás una **cámara web**, una **manzana roja**, una **manzana verde** y un **tomate rojo**.
 
 Necesitarás poder descargar y guardar archivos en tu computadora.
+
 --- collapse ---
 
 ---
@@ -16,18 +17,25 @@ title: ¿Dónde se almacenan mis imágenes?
 - Este proyecto utiliza una tecnología llamada 'aprendizaje automático', 'machine learning' en inglés. Los sistemas de aprendizaje automático son entrenados utilizando una gran cantidad de información.
 - Este proyecto no requiere que crees una cuenta o inicies sesión. Para este proyecto, las imágenes de ejemplo que uses para crear el modelo solo se almacenan temporalmente en tu navegador (solo en tu computadora).
 - No se envía ninguna imagen de tu cámara web a este sitio web ni a ningún otro sitio web.
---- /collapse ---
---- collapse ---
 
+--- /collapse ---
+
+--- collapse ---
 ---
 title: ¿No tienes YouTube? ¡Descarga los videos!
 ---
+
 Puedes [descargar todos los videos de este proyecto](https://rpf.io/p/es-LA/apple-vs-tomato-go){:target="_blank"}.
+
+
 --- /collapse ---
+
 --- collapse ---
 
 ---
 title: Licencia
 ---
+
 Queremos agradecer a [Samuel Cortinhas](https://www.kaggle.com/datasets/samuelcortinhas/apples-or-tomatoes-image-classification/data){:target="_blank"} por proporcionar el concepto e imágenes para este proyecto.
+
 --- /collapse ---
